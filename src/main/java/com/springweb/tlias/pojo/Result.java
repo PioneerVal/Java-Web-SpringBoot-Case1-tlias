@@ -22,13 +22,13 @@ public class Result {
     }
 
     //成功但没有返回体的方法
-    public static Result success(String msg){
-        return new Result(1,msg,null);
+    public static Result success(){
+        return new Result(1,"success",null);
     }
 
     //成功有返回体的方法
-    public static Result success(String msg,Object[] objects){
-        return new Result(1,msg,objects);
+    public static Result success(Object objects){
+        return new Result(1,"success",objects);
     }
 
     //失败返回的方法
